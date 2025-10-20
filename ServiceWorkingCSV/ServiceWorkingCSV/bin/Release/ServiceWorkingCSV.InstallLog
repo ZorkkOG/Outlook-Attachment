@@ -1,0 +1,32 @@
+﻿Installing assembly 'C:\Users\Egbertp\source\repos\ServiceWorkingCSV\ServiceWorkingCSV\bin\Release\ServiceWorkingCSV.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\Egbertp\source\repos\ServiceWorkingCSV\ServiceWorkingCSV\bin\Release\ServiceWorkingCSV.InstallLog
+   assemblypath = C:\Users\Egbertp\source\repos\ServiceWorkingCSV\ServiceWorkingCSV\bin\Release\ServiceWorkingCSV.exe
+An exception occurred while trying to find the installers in the C:\Users\Egbertp\source\repos\ServiceWorkingCSV\ServiceWorkingCSV\bin\Release\ServiceWorkingCSV.exe assembly.
+System.Reflection.ReflectionTypeLoadException: Unable to load one or more of the requested types. Retrieve the LoaderExceptions property for more information.
+Aborting installation for C:\Users\Egbertp\source\repos\ServiceWorkingCSV\ServiceWorkingCSV\bin\Release\ServiceWorkingCSV.exe.
+Rolling back assembly 'C:\Users\Egbertp\source\repos\ServiceWorkingCSV\ServiceWorkingCSV\bin\Release\ServiceWorkingCSV.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\Egbertp\source\repos\ServiceWorkingCSV\ServiceWorkingCSV\bin\Release\ServiceWorkingCSV.InstallLog
+   assemblypath = C:\Users\Egbertp\source\repos\ServiceWorkingCSV\ServiceWorkingCSV\bin\Release\ServiceWorkingCSV.exe
+An exception occurred while trying to find the installers in the C:\Users\Egbertp\source\repos\ServiceWorkingCSV\ServiceWorkingCSV\bin\Release\ServiceWorkingCSV.exe assembly.
+System.Reflection.ReflectionTypeLoadException: Unable to load one or more of the requested types. Retrieve the LoaderExceptions property for more information.
+Aborting installation for C:\Users\Egbertp\source\repos\ServiceWorkingCSV\ServiceWorkingCSV\bin\Release\ServiceWorkingCSV.exe.
+Installing assembly 'C:\Users\Egbertp\source\repos\ServiceWorkingCSV\ServiceWorkingCSV\bin\Release\ServiceWorkingCSV.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Users\Egbertp\source\repos\ServiceWorkingCSV\ServiceWorkingCSV\bin\Release\ServiceWorkingCSV.exe
+   logfile = C:\Users\Egbertp\source\repos\ServiceWorkingCSV\ServiceWorkingCSV\bin\Release\ServiceWorkingCSV.InstallLog
+An exception occurred while trying to find the installers in the C:\Users\Egbertp\source\repos\ServiceWorkingCSV\ServiceWorkingCSV\bin\Release\ServiceWorkingCSV.exe assembly.
+System.Reflection.ReflectionTypeLoadException: Unable to load one or more of the requested types. Retrieve the LoaderExceptions property for more information.
+Aborting installation for C:\Users\Egbertp\source\repos\ServiceWorkingCSV\ServiceWorkingCSV\bin\Release\ServiceWorkingCSV.exe.
+Rolling back assembly 'C:\Users\Egbertp\source\repos\ServiceWorkingCSV\ServiceWorkingCSV\bin\Release\ServiceWorkingCSV.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Users\Egbertp\source\repos\ServiceWorkingCSV\ServiceWorkingCSV\bin\Release\ServiceWorkingCSV.exe
+   logfile = C:\Users\Egbertp\source\repos\ServiceWorkingCSV\ServiceWorkingCSV\bin\Release\ServiceWorkingCSV.InstallLog
+An exception occurred while trying to find the installers in the C:\Users\Egbertp\source\repos\ServiceWorkingCSV\ServiceWorkingCSV\bin\Release\ServiceWorkingCSV.exe assembly.
+System.Reflection.ReflectionTypeLoadException: Unable to load one or more of the requested types. Retrieve the LoaderExceptions property for more information.
+Aborting installation for C:\Users\Egbertp\source\repos\ServiceWorkingCSV\ServiceWorkingCSV\bin\Release\ServiceWorkingCSV.exe.
